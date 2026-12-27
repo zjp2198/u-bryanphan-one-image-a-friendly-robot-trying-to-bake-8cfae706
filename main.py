@@ -1,7 +1,7 @@
 import os
 import shutil
 
-# One image only: a flour-dusted kitchen robot holding its lopsided loaf.
+# One image only (1024x1024): flour-dusted robot holding its lopsided loaf.
 here = os.path.dirname(os.path.abspath(__file__))
 out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(out, exist_ok=True)
